@@ -1,0 +1,109 @@
+{
+  "title": "intro-rw-unit-1-part-2",
+  "lessonDetails": {
+    "objective": "Objective: identify and use Unit 1 vocabulary in context.",
+    "activityType": "Reading & Writing:",
+    "interactionType": "T-Ss\nSs-Ss",
+    "estimatedTime": "5-8 minutes",
+    "assessment": "Ss take turns to read and answer the gap-fill questions",
+    "summaryFeedback": "Ss identified and used the Unit 1 vocabulary items accurately in context. Continued practice will improve accuracy and confidence."
+  },
+  "sentences": [
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "The children ___ a public school near their house. <br> attend. <br> feed. <br> flood. ",
+      "arabic": "يلتحق الأطفال بمدرسة حكومية بالقرب من منزلهم.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/attend.mp3",
+      "audioQuestion": "",
+      "answer": "The children attend a public school near their house.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Paris is a ___ city with millions of visitors every year. <br> unusual. <br> famous. <br> field. ",
+      "arabic": "باريس مدينة مشهورة يزورها ملايين السياح كل عام.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/famous.mp3",
+      "audioQuestion": "",
+      "answer": "Paris is a famous city with millions of visitors every year.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "My grandfather lives on a small ___ in the countryside. <br> farm. <br> flood. <br> attend. ",
+      "arabic": "يعيش جدي في مزرعة صغيرة في الريف.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/farm.mp3",
+      "audioQuestion": "",
+      "answer": "My grandfather lives on a small farm in the countryside.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Every morning, I ___ the cat before I go to work. <br> pick up. <br> attend. <br> feed. ",
+      "arabic": "كل صباح، أطعم القطة قبل أن أذهب إلى العمل.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/feed.mp3",
+      "audioQuestion": "",
+      "answer": "Every morning, I feed the cat before I go to work.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "The cows are eating green grass in a large ___. <br> field. <br> famous. <br> farm. ",
+      "arabic": "تأكل الأبقار العشب الأخضر في حقل كبير.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/field.mp3",
+      "audioQuestion": "",
+      "answer": "The cows are eating green grass in a large field.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "After the heavy rain, there was a big ___ on the main road. <br> unusual. <br> flood. <br> field. ",
+      "arabic": "بعد المطر الغزير، كان هناك فيضان كبير على الطريق الرئيسي.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/flood.mp3",
+      "audioQuestion": "",
+      "answer": "After the heavy rain, there was a big flood on the main road.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Can you ___ the books from the floor, please? <br> pick up. <br> feed. <br> attend. ",
+      "arabic": "هل يمكنك التقاط الكتب من على الأرض، من فضلك؟",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/pick_up.mp3",
+      "audioQuestion": "",
+      "answer": "Can you pick up the books from the floor, please?",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "It is ___ to see snow in the desert in summer. <br> famous. <br> unusual. <br> farm. ",
+      "arabic": "من غير المعتاد رؤية الثلج في الصحراء في فصل الصيف.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/unusual.mp3",
+      "audioQuestion": "",
+      "answer": "It is unusual to see snow in the desert in summer.",
+      "Image": ""
+    }
+  ]
+}

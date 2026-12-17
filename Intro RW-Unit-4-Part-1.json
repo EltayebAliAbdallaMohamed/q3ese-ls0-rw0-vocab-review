@@ -1,0 +1,121 @@
+{
+  "title": "intro-rw-unit-1-part-4",
+  "lessonDetails": {
+    "objective": "Objective: identify and use Unit 1 vocabulary in context.",
+    "activityType": "Reading & Writing:",
+    "interactionType": "T-Ss\nSs-Ss",
+    "estimatedTime": "5-8 minutes",
+    "assessment": "Ss take turns to read and answer the gap-fill questions",
+    "summaryFeedback": "Ss identified and used the Unit 1 vocabulary items accurately in context. Continued practice will improve accuracy and confidence."
+  },
+  "sentences": [
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "How much does a train ticket to London ___? <br> cost. <br> guess. <br> invite. ",
+      "arabic": "كم تكلف تذكرة القطار إلى لندن؟",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/cost.mp3",
+      "audioQuestion": "",
+      "answer": "How much does a train ticket to London cost?",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Can you ___ how old my grandfather is? <br> invite. <br> guess. <br> cost. ",
+      "arabic": "هل يمكنك أن تخمّن كم عمر جدي؟",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/guess.mp3",
+      "audioQuestion": "",
+      "answer": "Can you guess how old my grandfather is?",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Going to the park for a picnic is a great ___. <br> nature. <br> program. <br> idea. ",
+      "arabic": "الذهاب إلى الحديقة للتنزه فكرة رائعة.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/idea.mp3",
+      "audioQuestion": "",
+      "answer": "Going to the park for a picnic is a great idea.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "I want to ___ all my friends to my birthday dinner. <br> invite. <br> cost. <br> guess. ",
+      "arabic": "أريد أن أدعو جميع أصدقائي إلى عشاء عيد ميلادي.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/invite.mp3",
+      "audioQuestion": "",
+      "answer": "I want to invite all my friends to my birthday dinner.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "We love walking in the mountains and enjoying ___. <br> sightseeing. <br> nature. <br> idea. ",
+      "arabic": "نحن نحب المشي في الجبال والاستمتاع بالطبيعة.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/nature.mp3",
+      "audioQuestion": "",
+      "answer": "We love walking in the mountains and enjoying nature.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "My favorite television ___ starts at eight o'clock tonight. <br> idea. <br> nature. <br> program. ",
+      "arabic": "برنامجي التلفزيوني المفضل يبدأ الساعة الثامنة الليلة.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/program.mp3",
+      "audioQuestion": "",
+      "answer": "My favorite television program starts at eight o'clock tonight.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "On our vacation in Rome, we spent the whole day ___. <br> sightseeing. <br> program. <br> nature. ",
+      "arabic": "في عطلتنا في روما، قضينا اليوم بأكمله في مشاهدة المعالم السياحية.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/sightseeing.mp3",
+      "audioQuestion": "",
+      "answer": "On our vacation in Rome, we spent the whole day sightseeing.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "I like to ___ with my family on the weekends. <br> spend money. <br> spend time. <br> cost. ",
+      "arabic": "أحب أن أقضي الوقت مع عائلتي في عطلة نهاية الأسبوع.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/spend_time.mp3",
+      "audioQuestion": "",
+      "answer": "I like to spend time with my family on the weekends.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "She tries not to ___ on things she does not really need. <br> spend time. <br> invite. <br> spend money. ",
+      "arabic": "تحاول ألا تنفق المال على أشياء لا تحتاجها حقًا.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/spend_money.mp3",
+      "audioQuestion": "",
+      "answer": "She tries not to spend money on things she does not really need.",
+      "Image": ""
+    }
+  ]
+}
