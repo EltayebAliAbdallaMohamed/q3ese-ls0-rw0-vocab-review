@@ -1,0 +1,97 @@
+{
+  "title": "Intro-LS-Unit-3-Part-1",
+  "lessonDetails": {
+    "objective": "Objective: identify and use Unit 3 vocabulary in context.",
+    "activityType": "Listening & Speaking:",
+    "interactionType": "T-Ss\nSs-Ss",
+    "estimatedTime": "5-8 minutes",
+    "assessment": "Ss take turns to read and answer the gap-fill questions",
+    "summaryFeedback": "Ss identified and used the Unit 3 vocabulary items accurately in context. Continued practice will improve accuracy and confidence."
+  },
+  "sentences": [
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "You should ___ drinking too much sugary soda every day. <br> avoid. <br> organic. <br> memory. ",
+      "arabic": "يجب أن تتجنب شرب الكثير من المشروبات الغازية السكرية كل يوم.",
+      "refer_to": "Intro-LS-Unit 3",
+      "back_to": "",
+      "audio": "assets/audio/avoid.mp3",
+      "audioQuestion": "",
+      "answer": "You should avoid drinking too much sugary soda every day.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "This ice cream has a rich chocolate ___ that everyone loves. <br> ingredient. <br> flavour. <br> vegetarian. ",
+      "arabic": "يتمتع هذا الآيس كريم بنكهة شوكولاتة غنية يحبها الجميع.",
+      "refer_to": "Intro-LS-Unit 3",
+      "back_to": "",
+      "audio": "assets/audio/flavour.mp3",
+      "audioQuestion": "",
+      "answer": "This ice cream has a rich chocolate flavour that everyone loves.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Garlic is an important ___ in many traditional dishes. <br> memory. <br> nutritious. <br> ingredient. ",
+      "arabic": "الثوم مكون مهم في العديد من الأطباق التقليدية.",
+      "refer_to": "Intro-LS-Unit 3",
+      "back_to": "",
+      "audio": "assets/audio/ingredient.mp3",
+      "audioQuestion": "",
+      "answer": "Garlic is an important ingredient in many traditional dishes.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Taking photos helps me keep a special ___ of our family trips. <br> avoid. <br> memory. <br> organic. ",
+      "arabic": "يساعدني التقاط الصور على الاحتفاظ بذكرى مميزة لرحلاتنا العائلية.",
+      "refer_to": "Intro-LS-Unit 3",
+      "back_to": "",
+      "audio": "assets/audio/memory.mp3",
+      "audioQuestion": "",
+      "answer": "Taking photos helps me keep a special memory of our family trips.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Vegetable soup with beans is a healthy and ___ lunch. <br> nutritious. <br> vegetarian. <br> flavour. ",
+      "arabic": "حساء الخضروات مع الفاصوليا وجبة غداء صحية ومغذية.",
+      "refer_to": "Intro-LS-Unit 3",
+      "back_to": "",
+      "audio": "assets/audio/nutritious.mp3",
+      "audioQuestion": "",
+      "answer": "Vegetable soup with beans is a healthy and nutritious lunch.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "They buy ___ fruits grown without chemical pesticides. <br> ingredient. <br> organic. <br> avoid. ",
+      "arabic": "يشترون فواكه عضوية مزروعة دون مبيدات كيميائية.",
+      "refer_to": "Intro-LS-Unit 3",
+      "back_to": "",
+      "audio": "assets/audio/organic.mp3",
+      "audioQuestion": "",
+      "answer": "They buy organic fruits grown without chemical pesticides.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "My cousin is a ___ and does not eat meat or chicken. <br> memory. <br> nutritious. <br> vegetarian. ",
+      "arabic": "ابن عمي نباتي ولا يأكل اللحوم أو الدجاج.",
+      "refer_to": "Intro-LS-Unit 3",
+      "back_to": "",
+      "audio": "assets/audio/vegetarian.mp3",
+      "audioQuestion": "",
+      "answer": "My cousin is a vegetarian and does not eat meat or chicken.",
+      "Image": ""
+    }
+  ]
+}

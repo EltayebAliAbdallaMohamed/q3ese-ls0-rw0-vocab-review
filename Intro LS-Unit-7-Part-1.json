@@ -1,0 +1,193 @@
+{
+  "title": "Intro-LS-Unit-7-Part-1",
+  "lessonDetails": {
+    "objective": "Objective: identify and use Unit 7 vocabulary in context.",
+    "activityType": "Listening & Speaking:",
+    "interactionType": "T-Ss\nSs-Ss",
+    "estimatedTime": "5-8 minutes",
+    "assessment": "Ss take turns to read and answer the gap-fill questions",
+    "summaryFeedback": "Ss identified and used the Unit 7 vocabulary items accurately in context. Continued practice will improve accuracy and confidence."
+  },
+  "sentences": [
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "The manager is not ___ right now, so please call back later. <br> available. <br> historic. <br> nervous. ",
+      "arabic": "المدير غير متاح الآن، لذا يرجى معاودة الاتصال لاحقًا.",
+      "refer_to": "Intro-LS-Unit 7",
+      "back_to": "",
+      "audio": "assets/audio/available.mp3",
+      "audioQuestion": "",
+      "answer": "The manager is not available right now, so please call back later.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "The ___ temperature in this city during spring is about 22 degrees. <br> disappointed. <br> average. <br> available. ",
+      "arabic": "متوسط درجة الحرارة في هذه المدينة خلال فصل الربيع حوالي 22 درجة.",
+      "refer_to": "Intro-LS-Unit 7",
+      "back_to": "",
+      "audio": "assets/audio/average.mp3",
+      "audioQuestion": "",
+      "answer": "The average temperature in this city during spring is about 22 degrees.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "This country has a hot, dry ___ with very little rain. <br> lecture. <br> skyscraper. <br> climate. ",
+      "arabic": "تتمتع هذه الدولة بمناخ حار وجاف مع قليل جدًا من الأمطار.",
+      "refer_to": "Intro-LS-Unit 7",
+      "back_to": "",
+      "audio": "assets/audio/climate.mp3",
+      "audioQuestion": "",
+      "answer": "This country has a hot, dry climate with very little rain.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Traveling to other countries helps you learn about a new ___. <br> culture. <br> decision. <br> climate. ",
+      "arabic": "السفر إلى بلدان أخرى يساعدك على التعرف على ثقافة جديدة.",
+      "refer_to": "Intro-LS-Unit 7",
+      "back_to": "",
+      "audio": "assets/audio/culture.mp3",
+      "audioQuestion": "",
+      "answer": "Traveling to other countries helps you learn about a new culture.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Choosing a university is an important ___ for every student. <br> experience. <br> decision. <br> lecture. ",
+      "arabic": "اختيار الجامعة قرار مهم لكل طالب.",
+      "refer_to": "Intro-LS-Unit 7",
+      "back_to": "",
+      "audio": "assets/audio/decision.mp3",
+      "audioQuestion": "",
+      "answer": "Choosing a university is an important decision for every student.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "He felt ___ when his team lost the final match. <br> average. <br> historic. <br> disappointed. ",
+      "arabic": "شعر بخيبة أمل عندما خسر فريقه المباراة النهائية.",
+      "refer_to": "Intro-LS-Unit 7",
+      "back_to": "",
+      "audio": "assets/audio/disappointed.mp3",
+      "audioQuestion": "",
+      "answer": "He felt disappointed when his team lost the final match.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "We can ___ take the bus or walk to the museum. <br> either. <br> recently. <br> else. ",
+      "arabic": "يمكننا إما ركوب الحافلة أو المشي إلى المتحف.",
+      "refer_to": "Intro-LS-Unit 7",
+      "back_to": "",
+      "audio": "assets/audio/either.mp3",
+      "audioQuestion": "",
+      "answer": "We can either take the bus or walk to the museum.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "I already bought the milk and bread; do you need anything ___? <br> recently. <br> else. <br> whatever. ",
+      "arabic": "لقد اشتريت الحليب والخبز بالفعل؛ هل تحتاج إلى أي شيء آخر؟",
+      "refer_to": "Intro-LS-Unit 7",
+      "back_to": "",
+      "audio": "assets/audio/else.mp3",
+      "audioQuestion": "",
+      "answer": "I already bought the milk and bread; do you need anything else?",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Working at the bookstore last summer was a great ___. <br> experience. <br> skyscraper. <br> culture. ",
+      "arabic": "كان العمل في المكتبة الصيف الماضي تجربة رائعة.",
+      "refer_to": "Intro-LS-Unit 7",
+      "back_to": "",
+      "audio": "assets/audio/experience.mp3",
+      "audioQuestion": "",
+      "answer": "Working at the bookstore last summer was a great experience.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Tourists love visiting the ___ castle in the old part of town. <br> nervous. <br> historic. <br> available. ",
+      "arabic": "يحب السياح زيارة القلعة التاريخية في الجزء القديم من المدينة.",
+      "refer_to": "Intro-LS-Unit 7",
+      "back_to": "",
+      "audio": "assets/audio/historic.mp3",
+      "audioQuestion": "",
+      "answer": "Tourists love visiting the historic castle in the old part of town.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "The professor gave an interesting ___ about modern architecture today. <br> climate. <br> decision. <br> lecture. ",
+      "arabic": "ألقى الأستاذ محاضرة شيقة حول العمارة الحديثة اليوم.",
+      "refer_to": "Intro-LS-Unit 7",
+      "back_to": "",
+      "audio": "assets/audio/lecture.mp3",
+      "audioQuestion": "",
+      "answer": "The professor gave an interesting lecture about modern architecture today.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "She always feels a little ___ before speaking in front of a large crowd. <br> nervous. <br> average. <br> disappointed. ",
+      "arabic": "تشعر دائمًا ببعض التوتر قبل التحدث أمام حشد كبير.",
+      "refer_to": "Intro-LS-Unit 7",
+      "back_to": "",
+      "audio": "assets/audio/nervous.mp3",
+      "audioQuestion": "",
+      "answer": "She always feels a little nervous before speaking in front of a large crowd.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "They moved into a new apartment ___ and are still unpacking boxes. <br> either. <br> recently. <br> else. ",
+      "arabic": "انتقلوا إلى شقة جديدة مؤخرًا وما زالوا يفرغون الصناديق.",
+      "refer_to": "Intro-LS-Unit 7",
+      "back_to": "",
+      "audio": "assets/audio/recently.mp3",
+      "audioQuestion": "",
+      "answer": "They moved into a new apartment recently and are still unpacking boxes.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "You can order ___ you want from the menu for dinner tonight. <br> else. <br> either. <br> whatever. ",
+      "arabic": "يمكنك طلب أي شيء تريده من القائمة للعشاء الليلة.",
+      "refer_to": "Intro-LS-Unit 7",
+      "back_to": "",
+      "audio": "assets/audio/whatever.mp3",
+      "audioQuestion": "",
+      "answer": "You can order whatever you want from the menu for dinner tonight.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "The tallest ___ in the city has more than eighty floors. <br> skyscraper. <br> experience. <br> lecture. ",
+      "arabic": "أطول ناطحة سحاب في المدينة تتكون من أكثر من ثمانين طابقًا.",
+      "refer_to": "Intro-LS-Unit 7",
+      "back_to": "",
+      "audio": "assets/audio/skyscraper.mp3",
+      "audioQuestion": "",
+      "answer": "The tallest skyscraper in the city has more than eighty floors.",
+      "Image": ""
+    }
+  ]
+}

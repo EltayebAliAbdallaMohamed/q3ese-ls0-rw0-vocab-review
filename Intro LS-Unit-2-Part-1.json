@@ -1,0 +1,121 @@
+{
+  "title": "Intro-LS-Unit-2-Part-1",
+  "lessonDetails": {
+    "objective": "Objective: identify and use Unit 2 vocabulary in context.",
+    "activityType": "Listening & Speaking:",
+    "interactionType": "T-Ss\nSs-Ss",
+    "estimatedTime": "5-8 minutes",
+    "assessment": "Ss take turns to read and answer the gap-fill questions",
+    "summaryFeedback": "Ss identified and used the Unit 2 vocabulary items accurately in context. Continued practice will improve accuracy and confidence."
+  },
+  "sentences": [
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "The university ___ has a large library and three coffee shops. <br> campus. <br> skill. <br> community. ",
+      "arabic": "يضم الحرم الجامعي مكتبة كبيرة وثلاثة مقاهٍ.",
+      "refer_to": "Intro-LS-Unit 2",
+      "back_to": "",
+      "audio": "assets/audio/campus.mp3",
+      "audioQuestion": "",
+      "answer": "The university campus has a large library and three coffee shops.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Everyone in our ___ works together to keep the neighborhood clean. <br> professor. <br> community. <br> foreign language. ",
+      "arabic": "يعمل الجميع في مجتمعنا معًا للحفاظ على نظافة الحي.",
+      "refer_to": "Intro-LS-Unit 2",
+      "back_to": "",
+      "audio": "assets/audio/community.mp3",
+      "audioQuestion": "",
+      "answer": "Everyone in our community works together to keep the neighborhood clean.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "You can ___ the free dictionary app onto your phone. <br> download. <br> online. <br> special. ",
+      "arabic": "يمكنك تنزيل تطبيق القاموس المجاني على هاتفك.",
+      "refer_to": "Intro-LS-Unit 2",
+      "back_to": "",
+      "audio": "assets/audio/download.mp3",
+      "audioQuestion": "",
+      "answer": "You can download the free dictionary app onto your phone.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Learning a ___ helps you communicate when you travel abroad. <br> campus. <br> foreign language. <br> community. ",
+      "arabic": "تعلم لغة أجنبية يساعدك على التواصل عند السفر إلى الخارج.",
+      "refer_to": "Intro-LS-Unit 2",
+      "back_to": "",
+      "audio": "assets/audio/foreign_language.mp3",
+      "audioQuestion": "",
+      "answer": "Learning a foreign language helps you communicate when you travel abroad.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "She is taking an ___ English course from her home. <br> special. <br> online. <br> professor. ",
+      "arabic": "إنها تأخذ دورة لغة إنجليزية عبر الإنترنت من منزلها.",
+      "refer_to": "Intro-LS-Unit 2",
+      "back_to": "",
+      "audio": "assets/audio/online_adj.mp3",
+      "audioQuestion": "",
+      "answer": "She is taking an online English course from her home.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Our history ___ gave us an interesting homework assignment today. <br> skill. <br> campus. <br> professor. ",
+      "arabic": "أعطانا أستاذ التاريخ واجبًا منزليًا شيقًا اليوم.",
+      "refer_to": "Intro-LS-Unit 2",
+      "back_to": "",
+      "audio": "assets/audio/professor.mp3",
+      "audioQuestion": "",
+      "answer": "Our history professor gave us an interesting homework assignment today.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Typing quickly is a useful ___ for many office jobs. <br> skill. <br> professor. <br> community. ",
+      "arabic": "الكتابة السريعة مهارة مفيدة للعديد من الوظائف المكتبية.",
+      "refer_to": "Intro-LS-Unit 2",
+      "back_to": "",
+      "audio": "assets/audio/skill.mp3",
+      "audioQuestion": "",
+      "answer": "Typing quickly is a useful skill for many office jobs.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "We prepared a ___ meal to celebrate her graduation. <br> online. <br> special. <br> download. ",
+      "arabic": "أعددنا وجبة خاصة للاحتفال بتخرجها.",
+      "refer_to": "Intro-LS-Unit 2",
+      "back_to": "",
+      "audio": "assets/audio/special.mp3",
+      "audioQuestion": "",
+      "answer": "We prepared a special meal to celebrate her graduation.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Many students prefer to buy their textbooks ___ to save time. <br> special. <br> skill. <br> online. ",
+      "arabic": "يفضل العديد من الطلاب شراء كتبهم الدراسية عبر الإنترنت لتوفير الوقت.",
+      "refer_to": "Intro-LS-Unit 2",
+      "back_to": "",
+      "audio": "assets/audio/online_adv.mp3",
+      "audioQuestion": "",
+      "answer": "Many students prefer to buy their textbooks online to save time.",
+      "Image": ""
+    }
+  ]
+}

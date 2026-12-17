@@ -1,0 +1,97 @@
+{
+  "title": "Intro-LS-Unit-1-Part-1",
+  "lessonDetails": {
+    "objective": "Objective: identify and use Unit 1 vocabulary in context.",
+    "activityType": "Listening & Speaking:",
+    "interactionType": "T-Ss\nSs-Ss",
+    "estimatedTime": "5-8 minutes",
+    "assessment": "Ss take turns to read and answer the gap-fill questions",
+    "summaryFeedback": "Ss identified and used the Unit 1 vocabulary items accurately in context. Continued practice will improve accuracy and confidence."
+  },
+  "sentences": [
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Does this backpack ___ you or your brother? <br> belong to. <br> collect. <br> good at. ",
+      "arabic": "هل تعود حقيبة الظهر هذه لك أم لأخيك؟",
+      "refer_to": "Intro-LS-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/belong_to.mp3",
+      "audioQuestion": "",
+      "answer": "Does this backpack belong to you or your brother?",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "She joined the chess ___ at her school last week. <br> team. <br> club. <br> hobbies. ",
+      "arabic": "انضمت إلى نادي الشطرنج في مدرستها الأسبوع الماضي.",
+      "refer_to": "Intro-LS-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/club.mp3",
+      "audioQuestion": "",
+      "answer": "She joined the chess club at her school last week.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "My uncle likes to ___ old stamps from different countries. <br> collect. <br> belong to. <br> interested in. ",
+      "arabic": "يحب عمي جمع الطوابع القديمة من دول مختلفة.",
+      "refer_to": "Intro-LS-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/collect.mp3",
+      "audioQuestion": "",
+      "answer": "My uncle likes to collect old stamps from different countries.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "My sister is very ___ painting and drawing. <br> interested in. <br> good at. <br> belong to. ",
+      "arabic": "أختي بارعة جدًا في التلوين والرسم.",
+      "refer_to": "Intro-LS-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/good_at.mp3",
+      "audioQuestion": "",
+      "answer": "My sister is very good at painting and drawing.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Reading and swimming are my favorite ___ on the weekend. <br> club. <br> team. <br> hobbies. ",
+      "arabic": "القراءة والسباحة هما هوايتاي المفضلتان في عطلة نهاية الأسبوع.",
+      "refer_to": "Intro-LS-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/hobbies.mp3",
+      "audioQuestion": "",
+      "answer": "Reading and swimming are my favorite hobbies on the weekend.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Are you ___ learning how to play the guitar? <br> interested in. <br> good at. <br> belong to. ",
+      "arabic": "هل أنت مهتم بتعلم كيفية العزف على الجيتار؟",
+      "refer_to": "Intro-LS-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/interested_in.mp3",
+      "audioQuestion": "",
+      "answer": "Are you interested in learning how to play the guitar?",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Our football ___ won the match yesterday afternoon. <br> hobbies. <br> team. <br> club. ",
+      "arabic": "فاز فريقنا لكرة القدم بالمباراة بعد ظهر أمس.",
+      "refer_to": "Intro-LS-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/team.mp3",
+      "audioQuestion": "",
+      "answer": "Our football team won the match yesterday afternoon.",
+      "Image": ""
+    }
+  ]
+}

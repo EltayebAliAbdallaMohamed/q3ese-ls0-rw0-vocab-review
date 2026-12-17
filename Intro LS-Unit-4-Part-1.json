@@ -1,0 +1,121 @@
+{
+  "title": "Intro-LS-Unit-4-Part-1",
+  "lessonDetails": {
+    "objective": "Objective: identify and use Unit 4 vocabulary in context.",
+    "activityType": "Listening & Speaking:",
+    "interactionType": "T-Ss\nSs-Ss",
+    "estimatedTime": "5-8 minutes",
+    "assessment": "Ss take turns to read and answer the gap-fill questions",
+    "summaryFeedback": "Ss identified and used the Unit 4 vocabulary items accurately in context. Continued practice will improve accuracy and confidence."
+  },
+  "sentences": [
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "The shopping mall is always ___ on Friday evenings. <br> crowded. <br> relaxing. <br> outdoor. ",
+      "arabic": "يكون المركز التجاري مزدحمًا دائمًا مساء يوم الجمعة.",
+      "refer_to": "Intro-LS-Unit 4",
+      "back_to": "",
+      "audio": "assets/audio/crowded.mp3",
+      "audioQuestion": "",
+      "answer": "The shopping mall is always crowded on Friday evenings.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "They live in a ___ house with large glass windows. <br> tradition. <br> modern. <br> scene. ",
+      "arabic": "يعيشون في منزل حديث به نوافذ زجاجية كبيرة.",
+      "refer_to": "Intro-LS-Unit 4",
+      "back_to": "",
+      "audio": "assets/audio/modern.mp3",
+      "audioQuestion": "",
+      "answer": "They live in a modern house with large glass windows.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Camping in the mountains is a great way to enjoy ___. <br> nature. <br> provide. <br> outdoors. ",
+      "arabic": "التخييم في الجبال طريقة رائعة للاستمتاع بالطبيعة.",
+      "refer_to": "Intro-LS-Unit 4",
+      "back_to": "",
+      "audio": "assets/audio/nature.mp3",
+      "audioQuestion": "",
+      "answer": "Camping in the mountains is a great way to enjoy nature.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "When the weather is nice, we like to eat dinner ___. <br> modern. <br> outdoors. <br> tradition. ",
+      "arabic": "عندما يكون الطقس لطيفًا، نحب تناول العشاء في الهواء الطلق.",
+      "refer_to": "Intro-LS-Unit 4",
+      "back_to": "",
+      "audio": "assets/audio/outdoors.mp3",
+      "audioQuestion": "",
+      "answer": "When the weather is nice, we like to eat dinner outdoors.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Public parks ___ a safe place for children to play. <br> scene. <br> crowded. <br> provide. ",
+      "arabic": "توفر الحدائق العامة مكانًا آمنًا للعب الأطفال.",
+      "refer_to": "Intro-LS-Unit 4",
+      "back_to": "",
+      "audio": "assets/audio/provide.mp3",
+      "audioQuestion": "",
+      "answer": "Public parks provide a safe place for children to play.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Listening to quiet music after work is very ___. <br> relaxing. <br> outdoor. <br> crowded. ",
+      "arabic": "الاستماع إلى الموسيقى الهادئة بعد العمل مريح جدًا.",
+      "refer_to": "Intro-LS-Unit 4",
+      "back_to": "",
+      "audio": "assets/audio/relaxing.mp3",
+      "audioQuestion": "",
+      "answer": "Listening to quiet music after work is very relaxing.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "From the top of the hill, there is a beautiful ___ of the lake. <br> tradition. <br> scene. <br> nature. ",
+      "arabic": "من أعلى التل، هناك منظر جميل للبحيرة.",
+      "refer_to": "Intro-LS-Unit 4",
+      "back_to": "",
+      "audio": "assets/audio/scene.mp3",
+      "audioQuestion": "",
+      "answer": "From the top of the hill, there is a beautiful scene of the lake.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Serving coffee and dates to guests is an important ___ here. <br> modern. <br> scene. <br> tradition. ",
+      "arabic": "تقديم القهوة والتمر للضيوف تقليد مهم هنا.",
+      "refer_to": "Intro-LS-Unit 4",
+      "back_to": "",
+      "audio": "assets/audio/tradition.mp3",
+      "audioQuestion": "",
+      "answer": "Serving coffee and dates to guests is an important tradition here.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Hiking and cycling are popular ___ activities in the spring. <br> outdoor. <br> relaxing. <br> outdoors. ",
+      "arabic": "المشي لمسافات طويلة وركوب الدراجات من الأنشطة الخارجية الشائعة في فصل الربيع.",
+      "refer_to": "Intro-LS-Unit 4",
+      "back_to": "",
+      "audio": "assets/audio/outdoor.mp3",
+      "audioQuestion": "",
+      "answer": "Hiking and cycling are popular outdoor activities in the spring.",
+      "Image": ""
+    }
+  ]
+}

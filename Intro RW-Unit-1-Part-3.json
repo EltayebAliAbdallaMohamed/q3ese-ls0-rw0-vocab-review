@@ -1,0 +1,109 @@
+{
+  "title": "intro-rw-unit-1-part-3",
+  "lessonDetails": {
+    "objective": "Objective: identify and use Unit 1 vocabulary in context.",
+    "activityType": "Reading & Writing:",
+    "interactionType": "T-Ss\nSs-Ss",
+    "estimatedTime": "5-8 minutes",
+    "assessment": "Ss take turns to read and answer the gap-fill questions",
+    "summaryFeedback": "Ss identified and used the Unit 1 vocabulary items accurately in context. Continued practice will improve accuracy and confidence."
+  },
+  "sentences": [
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Families get together to ___ Eid with food and gifts. <br> celebrate. <br> grow. <br> prepare. ",
+      "arabic": "تجتمع العائلات للاحتفال بالعيد مع الطعام والهدايا.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/celebrate.mp3",
+      "audioQuestion": "",
+      "answer": "Families get together to celebrate Eid with food and gifts.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "The chocolate cake my mother made is really ___. <br> fresh. <br> delicious. <br> popular. ",
+      "arabic": "كعكة الشوكولاتة التي صنعتها أمي لذيذة جدًا.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/delicious.mp3",
+      "audioQuestion": "",
+      "answer": "The chocolate cake my mother made is really delicious.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "The graduation ceremony is a big ___ at our university. <br> event. <br> delicious. <br> fresh. ",
+      "arabic": "حفل التخرج هو حدث كبير في جامعتنا.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/event.mp3",
+      "audioQuestion": "",
+      "answer": "The graduation ceremony is a big event at our university.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "We buy ___ fruit and vegetables from the market every morning. <br> special. <br> fresh. <br> popular. ",
+      "arabic": "نشتري الفواكه والخضروات الطازجة من السوق كل صباح.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/fresh.mp3",
+      "audioQuestion": "",
+      "answer": "We buy fresh fruit and vegetables from the market every morning.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Farmers in this area ___ tomatoes and cucumbers. <br> celebrate. <br> grow. <br> prepare. ",
+      "arabic": "يزرع المزارعون في هذه المنطقة الطماطم والخيار.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/grow.mp3",
+      "audioQuestion": "",
+      "answer": "Farmers in this area grow tomatoes and cucumbers.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Football is the most ___ sport in many countries. <br> fresh. <br> delicious. <br> popular. ",
+      "arabic": "كرة القدم هي الرياضة الأكثر شعبية في العديد من البلدان.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/popular.mp3",
+      "audioQuestion": "",
+      "answer": "Football is the most popular sport in many countries.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "I need an hour to ___ dinner for our guests tonight. <br> prepare. <br> grow. <br> celebrate. ",
+      "arabic": "أحتاج إلى ساعة لتحضير العشاء لضيوفنا الليلة.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/prepare.mp3",
+      "audioQuestion": "",
+      "answer": "I need an hour to prepare dinner for our guests tonight.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "We wear our best clothes on ___ days like weddings. <br> fresh. <br> special. <br> delicious. ",
+      "arabic": "نرتدي أفضل ملابسنا في الأيام الخاصة مثل حفلات الزفاف.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/special.mp3",
+      "audioQuestion": "",
+      "answer": "We wear our best clothes on special days like weddings.",
+      "Image": ""
+    }
+  ]
+}

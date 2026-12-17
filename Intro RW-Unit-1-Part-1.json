@@ -1,0 +1,109 @@
+{
+  "title": "intro-rw-unit-1-part-1",
+  "lessonDetails": {
+    "objective": "Objective: identify and use Unit 1 vocabulary in context.",
+    "activityType": "Reading & Writing:",
+    "interactionType": "T-Ss\nSs-Ss",
+    "estimatedTime": "5-8 minutes",
+    "assessment": "Ss take turns to read and answer the gap-fill questions",
+    "summaryFeedback": "Ss identified and used the Unit 1 vocabulary items accurately in context. Continued practice will improve accuracy and confidence."
+  },
+  "sentences": [
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "I need to buy some warm ___ for the winter. <br> clothes. <br> friendly. <br> funny. ",
+      "arabic": "أحتاج إلى شراء بعض الملابس الدافئة لفصل الشتاء.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/clothes.mp3",
+      "audioQuestion": "",
+      "answer": "I need to buy some warm clothes for the winter.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Can you ___ your best friend to the class? <br> wear. <br> describe. <br> meet. ",
+      "arabic": "هل يمكنك أن تصف أفضل صديق لك للفصل؟",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/describe.mp3",
+      "audioQuestion": "",
+      "answer": "Can you describe your best friend to the class?",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Our new neighbor is very ___ and smiles at everyone. <br> thin. <br> overweight. <br> friendly. ",
+      "arabic": "جارنا الجديد ودود جدًا ويبتسم للجميع.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/friendly.mp3",
+      "audioQuestion": "",
+      "answer": "Our new neighbor is very friendly and smiles at everyone.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "He tells ___ stories that make everyone laugh. <br> funny. <br> clothes. <br> thin. ",
+      "arabic": "إنه يحكي قصصًا مضحكة تجعل الجميع يضحكون.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/funny.mp3",
+      "audioQuestion": "",
+      "answer": "He tells funny stories that make everyone laugh.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Let's ___ at the coffee shop at five o'clock. <br> describe. <br> meet. <br> wear. ",
+      "arabic": "دعنا نلتقي في المقهى الساعة الخامسة.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/meet.mp3",
+      "audioQuestion": "",
+      "answer": "Let's meet at the coffee shop at five o'clock.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "The doctor told him he is a little ___ and should exercise more. <br> friendly. <br> funny. <br> overweight. ",
+      "arabic": "أخبره الطبيب أنه يعاني من زيادة بسيطة في الوزن ويجب أن يمارس الرياضة أكثر.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/overweight.mp3",
+      "audioQuestion": "",
+      "answer": "The doctor told him he is a little overweight and should exercise more.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "My brother is tall and ___ because he runs every day. <br> thin. <br> clothes. <br> funny. ",
+      "arabic": "أخي طويل ونحيف لأنه يركض كل يوم.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/thin.mp3",
+      "audioQuestion": "",
+      "answer": "My brother is tall and thin because he runs every day.",
+      "Image": ""
+    },
+    {
+      "speaker": "",
+      "definition": "",
+      "english": "Students ___ a uniform at this school. <br> meet. <br> describe. <br> wear. ",
+      "arabic": "يرتدي الطلاب زيًا موحدًا في هذه المدرسة.",
+      "refer_to": "Intro-RW-Unit 1",
+      "back_to": "",
+      "audio": "assets/audio/wear.mp3",
+      "audioQuestion": "",
+      "answer": "Students wear a uniform at this school.",
+      "Image": ""
+    }
+  ]
+}
